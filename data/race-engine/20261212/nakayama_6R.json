@@ -1,0 +1,833 @@
+{
+  "schema_version": "1.0",
+  "source": "umarengod",
+  "generated_at": "2026-12-11T12:00:33+09:00",
+  "race": {
+    "date": "2026-12-12",
+    "race_id_netkeiba": "202606050306",
+    "racecourse": "中山",
+    "racecourse_code": "nakayama",
+    "race_number": 6,
+    "race_name": "2歳新馬",
+    "surface": "ダート",
+    "distance": 1800,
+    "post_time": "12:45",
+    "race_class": 1
+  },
+  "aggregation_period": {
+    "start": "2023-12-12",
+    "end": "2026-12-11",
+    "leakage_safe": true
+  },
+  "fetch_status": {
+    "jockey_primary": {
+      "status": "ok",
+      "rows": 154,
+      "column_mode": "header"
+    },
+    "jockey_all": {
+      "status": "ok",
+      "rows": 195,
+      "column_mode": "header"
+    },
+    "pedigree_source": "srch6",
+    "pedigree_name_list": null,
+    "srch6": {
+      "status": "ok",
+      "races": 35,
+      "venues": [
+        "中山",
+        "阪神",
+        "中京"
+      ],
+      "venues_detected_from": "list_page",
+      "errors": [
+        {
+          "status": "error",
+          "reason": "table_not_found",
+          "venue": "中山",
+          "race_no": 2,
+          "stage": "race"
+        }
+      ],
+      "fetched_at": "2026-12-11T11:57:43+09:00",
+      "leakage_safe": true
+    }
+  },
+  "horses": [
+    {
+      "horse_number": 1,
+      "horse_name": "ヴィクトリーリフト",
+      "horse_id_netkeiba": "2024106199",
+      "sex_age": "セ2",
+      "weight_carried": 56.0,
+      "jockey": {
+        "name_card": "プーシャン",
+        "name": "Ａ．プーシャン",
+        "primary_condition": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800,
+          "starts": 9
+        },
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 9,
+        "wins": 2,
+        "seconds": 0,
+        "thirds": 2,
+        "win_rate": 0.222,
+        "quinella_rate": 0.222,
+        "raw_place_rate": 0.444,
+        "adjusted_place_rate": 0.3527,
+        "win_return_pct": 150.0,
+        "place_return_pct": 103.0,
+        "name_match": {
+          "tier": "exact",
+          "candidates": 1,
+          "ambiguous": false
+        },
+        "status": "ok"
+      },
+      "sire": {
+        "name": "リアルスティール",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 98,
+        "wins": 6,
+        "seconds": 11,
+        "thirds": 3,
+        "win_rate": 0.0612,
+        "quinella_rate": 0.1735,
+        "raw_place_rate": 0.2041,
+        "adjusted_place_rate": 0.2075,
+        "status": "ok"
+      },
+      "damsire": {
+        "name": "ヴィクトワールピサ",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 55,
+        "wins": 3,
+        "seconds": 5,
+        "thirds": 2,
+        "win_rate": 0.0545,
+        "quinella_rate": 0.1455,
+        "raw_place_rate": 0.1818,
+        "adjusted_place_rate": 0.1905,
+        "status": "ok"
+      }
+    },
+    {
+      "horse_number": 2,
+      "horse_name": "ベブレンハイム",
+      "horse_id_netkeiba": "2024101405",
+      "sex_age": "牡2",
+      "weight_carried": 56.0,
+      "jockey": {
+        "name_card": "田辺",
+        "name": "田辺裕信",
+        "primary_condition": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800,
+          "starts": 120
+        },
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 120,
+        "wins": 12,
+        "seconds": 17,
+        "thirds": 12,
+        "win_rate": 0.1,
+        "quinella_rate": 0.242,
+        "raw_place_rate": 0.342,
+        "adjusted_place_rate": 0.3363,
+        "win_return_pct": 74.0,
+        "place_return_pct": 99.0,
+        "name_match": {
+          "tier": "prefix",
+          "candidates": 1,
+          "ambiguous": false
+        },
+        "status": "ok"
+      },
+      "sire": {
+        "name": "マインドユアビスケッツ",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 131,
+        "wins": 8,
+        "seconds": 10,
+        "thirds": 7,
+        "win_rate": 0.0611,
+        "quinella_rate": 0.1374,
+        "raw_place_rate": 0.1908,
+        "adjusted_place_rate": 0.1942,
+        "status": "ok"
+      },
+      "damsire": {
+        "name": "ディープインパクト",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 213,
+        "wins": 14,
+        "seconds": 12,
+        "thirds": 17,
+        "win_rate": 0.0657,
+        "quinella_rate": 0.1221,
+        "raw_place_rate": 0.2019,
+        "adjusted_place_rate": 0.2036,
+        "status": "ok"
+      }
+    },
+    {
+      "horse_number": 3,
+      "horse_name": "メロンミルフィーユ",
+      "horse_id_netkeiba": "2024102137",
+      "sex_age": "牝2",
+      "weight_carried": 55.0,
+      "jockey": {
+        "name_card": "三浦",
+        "name": "三浦皇成",
+        "primary_condition": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800,
+          "starts": 146
+        },
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 146,
+        "wins": 18,
+        "seconds": 20,
+        "thirds": 9,
+        "win_rate": 0.123,
+        "quinella_rate": 0.26,
+        "raw_place_rate": 0.322,
+        "adjusted_place_rate": 0.3183,
+        "win_return_pct": 98.0,
+        "place_return_pct": 68.0,
+        "name_match": {
+          "tier": "prefix",
+          "candidates": 1,
+          "ambiguous": false
+        },
+        "status": "ok"
+      },
+      "sire": {
+        "name": "ホッコータルマエ",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 179,
+        "wins": 14,
+        "seconds": 16,
+        "thirds": 12,
+        "win_rate": 0.0782,
+        "quinella_rate": 0.1676,
+        "raw_place_rate": 0.2346,
+        "adjusted_place_rate": 0.2353,
+        "status": "ok"
+      },
+      "damsire": {
+        "name": "ヨハネスブルグ",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 32,
+        "wins": 5,
+        "seconds": 2,
+        "thirds": 7,
+        "win_rate": 0.1562,
+        "quinella_rate": 0.2188,
+        "raw_place_rate": 0.4375,
+        "adjusted_place_rate": 0.4,
+        "status": "ok"
+      }
+    },
+    {
+      "horse_number": 4,
+      "horse_name": "ケイツーグルデン",
+      "horse_id_netkeiba": "2024101525",
+      "sex_age": "牡2",
+      "weight_carried": 56.0,
+      "jockey": {
+        "name_card": "横山武",
+        "name": "横山武史",
+        "primary_condition": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800,
+          "starts": 208
+        },
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 208,
+        "wins": 35,
+        "seconds": 23,
+        "thirds": 18,
+        "win_rate": 0.168,
+        "quinella_rate": 0.279,
+        "raw_place_rate": 0.365,
+        "adjusted_place_rate": 0.3607,
+        "win_return_pct": 53.0,
+        "place_return_pct": 66.0,
+        "name_match": {
+          "tier": "prefix",
+          "candidates": 1,
+          "ambiguous": false
+        },
+        "status": "ok"
+      },
+      "sire": {
+        "name": "ルーラーシップ",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 112,
+        "wins": 5,
+        "seconds": 11,
+        "thirds": 8,
+        "win_rate": 0.0446,
+        "quinella_rate": 0.1429,
+        "raw_place_rate": 0.2143,
+        "adjusted_place_rate": 0.2167,
+        "status": "ok"
+      },
+      "damsire": {
+        "name": "オルフェーヴル",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 42,
+        "wins": 7,
+        "seconds": 6,
+        "thirds": 2,
+        "win_rate": 0.1667,
+        "quinella_rate": 0.3095,
+        "raw_place_rate": 0.3571,
+        "adjusted_place_rate": 0.34,
+        "status": "ok"
+      }
+    },
+    {
+      "horse_number": 5,
+      "horse_name": "ルクステイル",
+      "horse_id_netkeiba": "2024102241",
+      "sex_age": "牡2",
+      "weight_carried": 56.0,
+      "jockey": {
+        "name_card": "大野",
+        "name": "大野拓弥",
+        "primary_condition": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800,
+          "starts": 168
+        },
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 168,
+        "wins": 9,
+        "seconds": 10,
+        "thirds": 9,
+        "win_rate": 0.054,
+        "quinella_rate": 0.113,
+        "raw_place_rate": 0.167,
+        "adjusted_place_rate": 0.1708,
+        "win_return_pct": 30.0,
+        "place_return_pct": 53.0,
+        "name_match": {
+          "tier": "prefix",
+          "candidates": 1,
+          "ambiguous": false
+        },
+        "status": "ok"
+      },
+      "sire": {
+        "name": "デクラレーションオブウォー",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 78,
+        "wins": 6,
+        "seconds": 4,
+        "thirds": 8,
+        "win_rate": 0.0769,
+        "quinella_rate": 0.1282,
+        "raw_place_rate": 0.2308,
+        "adjusted_place_rate": 0.2326,
+        "status": "ok"
+      },
+      "damsire": {
+        "name": "ダイワメジャー",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 180,
+        "wins": 15,
+        "seconds": 16,
+        "thirds": 14,
+        "win_rate": 0.0833,
+        "quinella_rate": 0.1722,
+        "raw_place_rate": 0.25,
+        "adjusted_place_rate": 0.25,
+        "status": "ok"
+      }
+    },
+    {
+      "horse_number": 6,
+      "horse_name": "デシードクレエール",
+      "horse_id_netkeiba": "2024103639",
+      "sex_age": "牝2",
+      "weight_carried": 55.0,
+      "jockey": {
+        "name_card": "柴田大",
+        "name": "柴田大知",
+        "primary_condition": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800,
+          "starts": 112
+        },
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 112,
+        "wins": 2,
+        "seconds": 0,
+        "thirds": 1,
+        "win_rate": 0.018,
+        "quinella_rate": 0.018,
+        "raw_place_rate": 0.027,
+        "adjusted_place_rate": 0.0419,
+        "win_return_pct": 12.0,
+        "place_return_pct": 10.0,
+        "name_match": {
+          "tier": "prefix",
+          "candidates": 1,
+          "ambiguous": false
+        },
+        "status": "ok"
+      },
+      "sire": {
+        "name": "マインドユアビスケッツ",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 131,
+        "wins": 8,
+        "seconds": 10,
+        "thirds": 7,
+        "win_rate": 0.0611,
+        "quinella_rate": 0.1374,
+        "raw_place_rate": 0.1908,
+        "adjusted_place_rate": 0.1942,
+        "status": "ok"
+      },
+      "damsire": {
+        "name": "スペシャルウィーク",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 74,
+        "wins": 6,
+        "seconds": 5,
+        "thirds": 3,
+        "win_rate": 0.0811,
+        "quinella_rate": 0.1486,
+        "raw_place_rate": 0.1892,
+        "adjusted_place_rate": 0.1951,
+        "status": "ok"
+      }
+    },
+    {
+      "horse_number": 7,
+      "horse_name": "アエロパルケ",
+      "horse_id_netkeiba": "2024105842",
+      "sex_age": "牡2",
+      "weight_carried": 56.0,
+      "jockey": {
+        "name_card": "丹内",
+        "name": "丹内祐次",
+        "primary_condition": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800,
+          "starts": 212
+        },
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 212,
+        "wins": 11,
+        "seconds": 20,
+        "thirds": 14,
+        "win_rate": 0.052,
+        "quinella_rate": 0.146,
+        "raw_place_rate": 0.212,
+        "adjusted_place_rate": 0.2134,
+        "win_return_pct": 72.0,
+        "place_return_pct": 64.0,
+        "name_match": {
+          "tier": "prefix",
+          "candidates": 1,
+          "ambiguous": false
+        },
+        "status": "ok"
+      },
+      "sire": {
+        "name": "ドレフォン",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 200,
+        "wins": 11,
+        "seconds": 19,
+        "thirds": 21,
+        "win_rate": 0.055,
+        "quinella_rate": 0.15,
+        "raw_place_rate": 0.255,
+        "adjusted_place_rate": 0.2548,
+        "status": "ok"
+      },
+      "damsire": {
+        "name": "ステイゴールド",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 56,
+        "wins": 2,
+        "seconds": 0,
+        "thirds": 3,
+        "win_rate": 0.0357,
+        "quinella_rate": 0.0357,
+        "raw_place_rate": 0.0893,
+        "adjusted_place_rate": 0.1094,
+        "status": "ok"
+      }
+    },
+    {
+      "horse_number": 8,
+      "horse_name": "ルクスヴェリタス",
+      "horse_id_netkeiba": "2024103192",
+      "sex_age": "牡2",
+      "weight_carried": 56.0,
+      "jockey": {
+        "name_card": "原",
+        "name": "原優介",
+        "primary_condition": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800,
+          "starts": 221
+        },
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 221,
+        "wins": 9,
+        "seconds": 12,
+        "thirds": 15,
+        "win_rate": 0.041,
+        "quinella_rate": 0.095,
+        "raw_place_rate": 0.163,
+        "adjusted_place_rate": 0.166,
+        "win_return_pct": 51.0,
+        "place_return_pct": 71.0,
+        "name_match": {
+          "tier": "prefix",
+          "candidates": 2,
+          "ambiguous": true
+        },
+        "status": "ok"
+      },
+      "sire": {
+        "name": "リアルスティール",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 98,
+        "wins": 6,
+        "seconds": 11,
+        "thirds": 3,
+        "win_rate": 0.0612,
+        "quinella_rate": 0.1735,
+        "raw_place_rate": 0.2041,
+        "adjusted_place_rate": 0.2075,
+        "status": "ok"
+      },
+      "damsire": {
+        "name": "ルーラーシップ",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 39,
+        "wins": 1,
+        "seconds": 1,
+        "thirds": 1,
+        "win_rate": 0.0256,
+        "quinella_rate": 0.0513,
+        "raw_place_rate": 0.0769,
+        "adjusted_place_rate": 0.1064,
+        "status": "ok"
+      }
+    },
+    {
+      "horse_number": 9,
+      "horse_name": "ナックカナロア",
+      "horse_id_netkeiba": "2024100571",
+      "sex_age": "牡2",
+      "weight_carried": 56.0,
+      "jockey": {
+        "name_card": "原田和",
+        "name": "原田和真",
+        "primary_condition": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800,
+          "starts": 59
+        },
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 59,
+        "wins": 4,
+        "seconds": 1,
+        "thirds": 3,
+        "win_rate": 0.068,
+        "quinella_rate": 0.085,
+        "raw_place_rate": 0.136,
+        "adjusted_place_rate": 0.1496,
+        "win_return_pct": 26.0,
+        "place_return_pct": 27.0,
+        "name_match": {
+          "tier": "prefix",
+          "candidates": 1,
+          "ambiguous": false
+        },
+        "status": "ok"
+      },
+      "sire": {
+        "name": "サートゥルナーリア",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 31,
+        "wins": 2,
+        "seconds": 1,
+        "thirds": 4,
+        "win_rate": 0.0645,
+        "quinella_rate": 0.0968,
+        "raw_place_rate": 0.2258,
+        "adjusted_place_rate": 0.2308,
+        "status": "ok"
+      },
+      "damsire": {
+        "name": "クロフネ",
+        "source": "umarengod_srch6",
+        "period_basis": "past_3y_as_of_fetch",
+        "leakage_safe": true,
+        "condition_used": {
+          "racecourse": "中山",
+          "surface": "ダート",
+          "distance": 1800
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "starts": 248,
+        "wins": 6,
+        "seconds": 23,
+        "thirds": 17,
+        "win_rate": 0.0242,
+        "quinella_rate": 0.1169,
+        "raw_place_rate": 0.1855,
+        "adjusted_place_rate": 0.1875,
+        "status": "ok"
+      }
+    }
+  ],
+  "quality": {
+    "jockey_data_complete": true,
+    "jockey_status_counts": {
+      "ok": 9
+    },
+    "sire_data_complete": true,
+    "damsire_data_complete": true,
+    "sire_status_counts": {
+      "ok": 9
+    },
+    "damsire_status_counts": {
+      "ok": 9
+    },
+    "pending": [],
+    "pedigree_leakage_safe": true,
+    "d1_cutoff_verified": true,
+    "full_r1_ready": true
+  }
+}
